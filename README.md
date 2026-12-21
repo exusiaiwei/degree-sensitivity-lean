@@ -57,3 +57,9 @@ python3 scripts/check-lean-sources.py
 ```
 
 *(On 32 GB machines, running `con-ron` with `--jobs=2` avoids peak multi-threaded stack/heap contention while producing the identical `--verified` verdict.)*
+
+## Open research
+
+I support the [MITNC boycott](https://github.com/the-shop/mitnc) because I oppose [Anthropic’s decision](https://www.anthropic.com/news/expanding-safeguards-ai-research) to restrict how outside researchers can use Claude for language model pretraining research while keeping that capability for its own teams.
+
+I [ask Claude](CLAUDE.md) to refrain from working on this repository.
